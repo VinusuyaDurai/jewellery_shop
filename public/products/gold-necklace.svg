@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a2520"/>
+      <stop offset="100%" stop-color="#12100e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4d78b"/>
+      <stop offset="100%" stop-color="#c7922f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <circle cx="600" cy="520" r="260" fill="none" stroke="url(#gold)" stroke-width="26"/>
+  <circle cx="600" cy="770" r="58" fill="url(#gold)"/>
+  <text x="600" y="1010" fill="#f4d78b" font-family="Georgia,serif" font-size="74" text-anchor="middle">Gold Necklace</text>
+</svg>

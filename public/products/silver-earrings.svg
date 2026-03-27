@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161c22"/>
+      <stop offset="100%" stop-color="#0f1318"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0f4fa"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <circle cx="420" cy="470" r="170" fill="none" stroke="url(#silver)" stroke-width="22"/>
+  <circle cx="780" cy="470" r="170" fill="none" stroke="url(#silver)" stroke-width="22"/>
+  <circle cx="420" cy="680" r="44" fill="url(#silver)"/>
+  <circle cx="780" cy="680" r="44" fill="url(#silver)"/>
+  <text x="600" y="1010" fill="#d9e2ee" font-family="Georgia,serif" font-size="74" text-anchor="middle">Silver Earrings</text>
+</svg>
